@@ -1,0 +1,41 @@
+.header {
+    width: 1440px;
+}
+
+.row {
+    display: flex;
+    margin-top: 44px;
+}
+
+.logo {
+    display: block;
+    width: 85px;
+    height: 34px;
+    object-fit: cover;
+}
+
+.menu {
+    display: flex;
+    margin-left: 42px;
+    color: #171100;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 28px;
+}
+
+.act {
+    display: block;
+    flex-shrink: 0;
+    width: 144px;
+    height: 49px;
+    color: #fff;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 28px;
+    background-color: #171100;
+    border-radius: 24.5px;
+}
